@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HyperPerfSaver</string>
+    <string name="app_xposed_description">Refresh rate and performance control module for HyperOS</string>
+    <string name="app_version">Version %1$s</string>
+
+    <string name="tab_refresh_rate">Refresh rate</string>
+    <string name="tab_joyose">Joyose</string>
+    <string name="tab_about">About</string>
+
+    <string name="search_apps">Search apps</string>
+    <string name="apps_options_title">Display &amp; sorting</string>
+    <string name="apps_options_sort_title">Sort by</string>
+    <string name="sort_label">App name</string>
+    <string name="sort_package_name">Package name</string>
+    <string name="sort_install_time">Install time</string>
+    <string name="sort_update_time">Update time</string>
+    <string name="apps_show_saved_first">Pin apps with custom settings to the top</string>
+    <string name="apps_show_saved_first_summary">Show apps with a custom refresh rate at the top of the list</string>
+    <string name="apps_show_system">Show system apps</string>
+    <string name="apps_show_system_summary">Show all system apps in the list</string>
+    <string name="apps_show_customized_only">Only show customized apps</string>
+    <string name="apps_show_customized_only_summary">Only show apps with a custom refresh rate in the list</string>
+    <string name="apps_refresh">Refresh app list</string>
+    <string name="apps_group_global">Global</string>
+    <string name="apps_default_fps_title">Default screen refresh rate</string>
+    <string name="apps_default_fps_summary">Refresh rate used by apps without a custom setting</string>
+    <string name="apps_overview_title">Screen refresh rate</string>
+    <string name="apps_overview_summary">Apps with a custom refresh rate: %1$d</string>
+    <string name="apps_overview_default_label">Default refresh rate</string>
+    <string name="apps_overview_max_label">Max supported</string>
+    <string name="fps_system">System</string>
+    <string name="fps_default">Default</string>
+    <string name="fps_no_limit">No limit</string>
+    <string name="fps_value_hz">%1$d Hz</string>
+    <string name="dc_compat_title">DC dimming compatibility</string>
+    <string name="dc_compat_fps_limit_title">Refresh rate cap</string>
+    <string name="dc_compat_fps_limit_summary">Cap the refresh rate while DC dimming is active</string>
+    <string name="dc_compat_brightness_title">Brightness threshold</string>
+    <string name="dc_compat_brightness_summary">Detect DC dimming below this brightness. Current threshold: %1$d</string>
+    <string name="apps_group_apps">Applications</string>
+    <string name="apps_group_apps_count">Applications (%1$d)</string>
+    <string name="apps_empty">No apps found</string>
+    <string name="apps_load_failed">Failed to load the app list</string>
+    <string name="apps_empty_customized">No apps have a custom refresh rate yet</string>
+    <string name="apps_loading">Loading apps…</string>
+    <string name="apps_permission_title">App list permission</string>
+    <string name="apps_permission_summary">HyperPerfSaver needs this permission to read installed apps. Tap to open HyperOS app settings.</string>
+    <string name="apps_permission_denied">App list permission was not granted</string>
+    <string name="open_settings">Settings</string>
+    <string name="icon_content_desc">Icon of %1$s</string>
+    <string name="warning_powerkeeper_disabled">Battery &amp; performance is disabled, refresh rate hooks may not work</string>
+    <string name="warning_joyose_disabled">Joyose is disabled, policy hooks may not work</string>
+
+    <string name="joyose_rule_title">Cloud profile rule</string>
+    <string name="joyose_rule_summary">Changes take effect after clearing Joyose data and restarting its service.</string>
+    <string name="joyose_rule_block_all">Block all rules</string>
+    <string name="joyose_rule_remove_app_list">Remove app rules</string>
+    <string name="joyose_rule_remove_app_dynamic_fps">Remove dynamic FPS rules</string>
+    <string name="joyose_rule_modify_app_dynamic_fps">Modify dynamic FPS rules</string>
+    <string name="joyose_rule_keep_all">Keep all rules</string>
+    <string name="joyose_root_title">Root actions</string>
+    <string name="joyose_cmd_clear_data">Clear Joyose data</string>
+    <string name="joyose_cmd_start_service">Start Joyose service</string>
+    <string name="joyose_cmd_stop_service">Stop Joyose service</string>
+    <string name="joyose_root_result">[%1$d] %2$s</string>
+    <string name="joyose_root_failed">Root command failed: %1$s</string>
+    <string name="joyose_root_no_output">Done</string>
+    <string name="joyose_profile_title">Current profile</string>
+    <string name="joyose_profile_copy">Copy</string>
+    <string name="joyose_copy_confirm_title">Copy to clipboard</string>
+    <string name="joyose_copy_confirm_message">Copy the current Joyose profile JSON to the clipboard?</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_confirm">Confirm</string>
+    <string name="joyose_copied">Copied to clipboard</string>
+    <string name="joyose_cloud_control_title">Cloud control</string>
+    <string name="joyose_cloud_control_disable">Disable cloud control</string>
+    <string name="joyose_cloud_control_disable_summary">Globally stop Joyose from syncing cloud control data, covering all cloud-delivered policies, not just refresh rate.</string>
+    <string name="joyose_overview_status_disabled">Cloud control disabled</string>
+    <string name="joyose_overview_status_enabled">Cloud control enabled</string>
+    <string name="joyose_overview_summary_disabled">Joyose cloud sync is blocked globally. Cloud-delivered policies are never applied.</string>
+    <string name="joyose_overview_summary_enabled">Joyose still syncs cloud policies. The rule below controls how they are rewritten.</string>
+    <string name="joyose_overview_rule_label">Current rule</string>
+    <string name="joyose_overview_cloud_label">Cloud sync</string>
+    <string name="joyose_overview_cloud_disabled">Disabled</string>
+    <string name="joyose_overview_cloud_enabled">Enabled</string>
+    <string name="joyose_rule_short_block_all">Block all</string>
+    <string name="joyose_rule_short_remove_app_list">Remove app rules</string>
+    <string name="joyose_rule_short_remove_app_dynamic_fps">Remove dynamic FPS</string>
+    <string name="joyose_rule_short_modify_app_dynamic_fps">Modify dynamic FPS</string>
+    <string name="joyose_rule_short_keep_all">Keep all</string>
+    <string name="joyose_rule_block_all_summary">Ignore all cloud-delivered rules.</string>
+    <string name="joyose_rule_remove_app_list_summary">Remove per-app rules from the cloud profile.</string>
+    <string name="joyose_rule_remove_app_dynamic_fps_summary">Remove dynamic frame rate rules from the cloud profile.</string>
+    <string name="joyose_rule_modify_app_dynamic_fps_summary">Rewrite dynamic frame rate limits to 999.</string>
+    <string name="joyose_rule_keep_all_summary">Keep all cloud rules and apply them as-is.</string>
+    <string name="joyose_root_clear_confirm_title">Clear Joyose data?</string>
+    <string name="joyose_root_clear_confirm_message">This runs pm clear com.xiaomi.joyose as root. All Joyose app data will be erased, and the cached profile shown in this app will be cleared. Root access is required.</string>
+    <string name="joyose_root_clear_confirm_action">Clear</string>
+    <string name="joyose_profile_captured">Captured profile</string>
+    <string name="joyose_profile_empty_title">No profile captured yet</string>
+    <string name="joyose_profile_empty_summary">The JSON intercepted and rewritten by this module will appear here after Joyose syncs its cloud configuration.</string>
+    <string name="joyose_profile_meta">JSON · %1$d lines</string>
+    <string name="joyose_profile_expand">Show all (%1$d lines)</string>
+    <string name="joyose_profile_collapse">Collapse</string>
+
+    <string name="about_version_summary">Refresh rate and performance control module for HyperOS.</string>
+    <string name="about_links_title">Links</string>
+    <string name="about_github">GitHub repository</string>
+    <string name="about_special_thanks">Special thanks</string>
+    <string name="about_special_thanks_summary">Open-source projects and thanks</string>
+    <string name="thanks_original_project">MIUIPerfSaver</string>
+    <string name="about_appearance_title">Appearance</string>
+    <string name="about_show_launcher_icon">Show launcher icon</string>
+    <string name="about_show_launcher_icon_summary">When turned off, hides the app icon on the home screen; the module settings page is still available from Xposed Manager.</string>
+    <string name="about_restart_oobe">Restart OOBE</string>
+    <string name="about_restart_oobe_summary">Show the first-launch guide and recommended settings again</string>
+    <string name="about_launcher_icon_failed">Could not change the launcher icon setting</string>
+    <string name="about_environment_title">Environment</string>
+    <string name="about_environment_xposed_title">Xposed framework</string>
+    <string name="about_xposed_version">Xposed version %1$d</string>
+    <string name="about_xposed_inactive">Xposed framework is not active. Enable HyperPerfSaver in LSPosed and select the recommended scope.</string>
+    <string name="about_xposed_active_short">Active</string>
+    <string name="about_xposed_inactive_short">Inactive</string>
+    <string name="about_tag_xposed">Xposed Hook</string>
+    <string name="about_tag_root">Optional Root support</string>
+    <string name="about_license_title">License</string>
+    <string name="about_license_name">GPL-3.0</string>
+    <string name="about_license_summary">GNU General Public License v3.0</string>
+    <string name="thanks_projects_title">Original project</string>
+    <string name="thanks_miuix_title">Component library</string>
+    <string name="thanks_miuix_library">Miuix</string>
+    <string name="developer_notes_title">Developer ramblings</string>
+    <string name="developer_notes_p1">To be honest, I\'m not quite sure how to evaluate it.</string>
+    <string name="developer_notes_p2">The original project hasn\'t been updated or maintained for a long time, yet almost all of its features still work on HyperOS 4. Is that a testament to Xiaomi\'s excellent code compatibility, or does it just mean this heap of an OS was never cleaned up at all…?</string>
+    <string name="developer_notes_p3">I still can\'t understand.</string>
+    <string name="developer_notes_p3_body">Why does Xiaomi lock system components like Compass, Recorder, Calendar, Clock, Music, and Services &amp; feedback to 60 fps at the default refresh rate (90 fps on Xiaomi flagships)?</string>
+    <string name="developer_notes_p4">Finally, thanks again to the original author Rdtoy for their work. Code written by the older generation still feels reassuring ✧*｡٩(ˊωˋ*)و✧*｡</string>
+    <string name="navigate_back">Back</string>
+
+    <string name="url_project_page">https://github.com/YunYanShaoKaoJiang/HyperPerfSaver</string>
+    <string name="url_original_project">https://github.com/rdtoy/MIUIPerfSaver</string>
+    <string name="url_miuix">https://github.com/compose-miuix-ui/miuix</string>
+    <string name="url_license">https://www.gnu.org/licenses/gpl-3.0.html</string>
+
+    <string name="onboarding_welcome_title">Welcome to HyperPerfSaver</string>
+    <string name="onboarding_welcome_subtitle">Refresh rate and performance control for HyperOS</string>
+    <string name="onboarding_feature_refresh_title">Custom refresh rate per app</string>
+    <string name="onboarding_feature_refresh_summary">Choose a screen refresh rate for each app individually. Apps without a custom setting use the global default.</string>
+    <string name="onboarding_feature_joyose_title">Joyose control</string>
+    <string name="onboarding_feature_joyose_summary">Rewrite cloud profile rules, disable cloud control globally, and perform advanced Joyose service operations.</string>
+    <string name="onboarding_feature_miuix_title">A refreshing new design</string>
+    <string name="onboarding_feature_miuix_summary">A new soft-glass material and lighting design responds to your touch for a more refined visual feel. Supports the flexible floating framework and adapts to multiple screen sizes for more immersive browsing and a clearer feature hierarchy.</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_next">Continue</string>
+    <string name="onboarding_permissions_title">Permissions &amp; activation</string>
+    <string name="onboarding_permissions_intro">Make sure the following items are ready before getting started.</string>
+    <string name="onboarding_item_xposed_title">Xposed module active</string>
+    <string name="onboarding_item_xposed_ready">API %1$d active</string>
+    <string name="onboarding_item_xposed_missing">Not active</string>
+    <string name="onboarding_item_xposed_summary">Enable HyperPerfSaver in LSPosed and set its scope to Battery &amp; performance (com.miui.powerkeeper) and Joyose (com.xiaomi.joyose).</string>
+    <string name="onboarding_item_app_list_title">App list permission</string>
+    <string name="onboarding_item_app_list_ready">Granted</string>
+    <string name="onboarding_item_app_list_missing">Not granted</string>
+    <string name="onboarding_item_app_list_summary">HyperPerfSaver needs this permission to list installed apps.</string>
+    <string name="onboarding_item_root_title">Root access</string>
+    <string name="onboarding_item_root_checking">Checking…</string>
+    <string name="onboarding_item_root_ready">Granted</string>
+    <string name="onboarding_item_root_missing">Not granted</string>
+    <string name="onboarding_item_root_summary">Root access is required for the root actions on the Joyose page. All other features work without it.</string>
+    <string name="onboarding_item_packages_title">Joyose &amp; battery apps</string>
+    <string name="onboarding_item_packages_ready">Installed</string>
+    <string name="onboarding_item_packages_missing">Not found</string>
+    <string name="onboarding_item_packages_summary">HyperPerfSaver features rely on the system Joyose and Battery &amp; performance apps.</string>
+    <string name="onboarding_grant">Grant</string>
+    <string name="onboarding_recheck">Recheck</string>
+    <string name="onboarding_basics_title">Basic settings</string>
+    <string name="onboarding_basics_intro">You can change these at any time in the app.</string>
+    <string name="onboarding_finish_title">Setup complete</string>
+    <string name="onboarding_finish_summary">HyperPerfSaver is ready.\nNow configure refresh rates and Joyose policies from the main screen.</string>
+    <string name="onboarding_start">Start using</string>
+    <string name="onboarding_recommended_title">Developer recommendations</string>
+    <string name="onboarding_recommended_intro">These are the settings we recommend applying for a better experience. You can change these settings at any time in the app.</string>
+    <string name="onboarding_recommended_fps_title">Recommended refresh rate</string>
+    <string name="onboarding_recommended_fps_summary">At the default refresh rate, Xiaomi locks these apps to 60 Hz / 90 Hz. HyperPerfSaver sets them to 120 Hz for smoother scrolling and animations; other apps keep the global default.</string>
+    <string name="onboarding_recommended_fps_unsupported">120 Hz is not in this display\'s supported refresh rates, so app refresh rates will be skipped.</string>
+    <string name="onboarding_recommended_apply">Apply recommendations</string>
+    <string name="onboarding_recommended_not_installed">Not installed</string>
+    <string-array name="recommended_app_packages">
+        <item>com.milink.service</item>
+        <item>com.android.calendar</item>
+        <item>com.android.deskclock</item>
+        <item>com.android.soundrecorder</item>
+        <item>com.mipay.wallet</item>
+        <item>com.android.providers.downloads.ui</item>
+        <item>com.miui.huanji</item>
+        <item>com.miui.compass</item>
+        <item>com.xiaomi.scanner</item>
+        <item>com.android.camera</item>
+        <item>com.miui.virtualsim</item>
+        <item>com.miui.video</item>
+        <item>com.miui.miservice</item>
+        <item>com.xiaomi.vipaccount</item>
+        <item>com.miui.player</item>
+    </string-array>
+    <string-array name="recommended_app_names">
+        <item>Device interconnect</item>
+        <item>Calendar</item>
+        <item>Clock</item>
+        <item>Recorder</item>
+        <item>Wallet</item>
+        <item>Downloads</item>
+        <item>Mi Mover</item>
+        <item>Compass</item>
+        <item>AI Scanner</item>
+        <item>Camera</item>
+        <item>Global roaming</item>
+        <item>Mi Video</item>
+        <item>Services &amp; feedback</item>
+        <item>Mi Community</item>
+        <item>Mi Music</item>
+    </string-array>
+    <string name="nav_rail_expand">Expand navigation</string>
+    <string name="nav_rail_collapse">Collapse navigation</string>
+</resources>

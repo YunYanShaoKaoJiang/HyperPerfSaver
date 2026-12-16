@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HyperPerfSaver</string>
+    <string name="app_xposed_description">适用于 HyperOS 的刷新率与性能控制模块</string>
+    <string name="app_version">版本 %1$s</string>
+
+    <string name="tab_refresh_rate">刷新率</string>
+    <string name="tab_joyose">Joyose</string>
+    <string name="tab_about">关于</string>
+
+    <string name="search_apps">搜索应用</string>
+    <string name="apps_options_title">显示与排序</string>
+    <string name="apps_options_sort_title">排序方式</string>
+    <string name="sort_label">应用名称</string>
+    <string name="sort_package_name">包名</string>
+    <string name="sort_install_time">安装时间</string>
+    <string name="sort_update_time">更新时间</string>
+    <string name="apps_show_saved_first">置顶显示已设置的应用</string>
+    <string name="apps_show_saved_first_summary">将已自定义刷新率的应用显示在列表顶部</string>
+    <string name="apps_show_system">显示系统应用</string>
+    <string name="apps_show_system_summary">在列表中显示所有系统应用</string>
+    <string name="apps_show_customized_only">仅显示已自定义</string>
+    <string name="apps_show_customized_only_summary">只在列表中显示单独设置过刷新率的应用</string>
+    <string name="apps_refresh">刷新应用列表</string>
+    <string name="apps_group_global">全局</string>
+    <string name="apps_default_fps_title">默认屏幕刷新率</string>
+    <string name="apps_default_fps_summary">未单独设置的应用所使用的刷新率</string>
+    <string name="apps_overview_title">屏幕刷新率</string>
+    <string name="apps_overview_summary">已为 %1$d 个应用单独设置刷新率。</string>
+    <string name="apps_overview_default_label">默认刷新率</string>
+    <string name="apps_overview_max_label">最高支持</string>
+    <string name="fps_system">系统</string>
+    <string name="fps_default">默认</string>
+    <string name="fps_no_limit">不限制</string>
+    <string name="fps_value_hz">%1$d Hz</string>
+    <string name="dc_compat_title">DC 调光兼容</string>
+    <string name="dc_compat_fps_limit_title">刷新率上限</string>
+    <string name="dc_compat_fps_limit_summary">开启 DC 调光时限制屏幕刷新率</string>
+    <string name="dc_compat_brightness_title">亮度阈值</string>
+    <string name="dc_compat_brightness_summary">亮度低于该值时识别为 DC 调光，当前阈值：%1$d</string>
+    <string name="apps_group_apps">应用列表</string>
+    <string name="apps_group_apps_count">应用列表（%1$d）</string>
+    <string name="apps_empty">未找到应用</string>
+    <string name="apps_load_failed">加载应用列表失败</string>
+    <string name="apps_empty_customized">还没有为应用单独设置刷新率</string>
+    <string name="apps_loading">正在加载应用…</string>
+    <string name="apps_permission_title">应用列表权限</string>
+    <string name="apps_permission_summary">HyperPerfSaver 需要此权限才能读取已安装应用，点击前往 HyperOS 应用设置</string>
+    <string name="apps_permission_denied">未授予应用列表权限</string>
+    <string name="open_settings">去设置</string>
+    <string name="icon_content_desc">%1$s 的应用图标</string>
+    <string name="warning_powerkeeper_disabled">电量与性能 未启用，刷新率 Hook 可能无法生效</string>
+    <string name="warning_joyose_disabled">Joyose 未启用，策略 Hook 可能无法生效</string>
+
+    <string name="joyose_rule_title">云端策略规则</string>
+    <string name="joyose_rule_summary">修改后请清除 Joyose 数据并重启服务以生效。</string>
+    <string name="joyose_rule_block_all">阻止全部规则</string>
+    <string name="joyose_rule_remove_app_list">移除应用规则</string>
+    <string name="joyose_rule_remove_app_dynamic_fps">移除动态帧率规则</string>
+    <string name="joyose_rule_modify_app_dynamic_fps">修改动态帧率规则</string>
+    <string name="joyose_rule_keep_all">保留全部规则</string>
+    <string name="joyose_root_title">Root 操作</string>
+    <string name="joyose_cmd_clear_data">清除 Joyose 数据</string>
+    <string name="joyose_cmd_start_service">启动 Joyose 服务</string>
+    <string name="joyose_cmd_stop_service">停止 Joyose 服务</string>
+    <string name="joyose_root_result">[%1$d] %2$s</string>
+    <string name="joyose_root_failed">Root 命令执行失败：%1$s</string>
+    <string name="joyose_root_no_output">完成</string>
+    <string name="joyose_profile_title">当前配置</string>
+    <string name="joyose_profile_copy">复制</string>
+    <string name="joyose_copy_confirm_title">复制到剪贴板</string>
+    <string name="joyose_copy_confirm_message">确认复制当前 Joyose 配置 JSON 到剪贴板？</string>
+    <string name="dialog_cancel">取消</string>
+    <string name="dialog_confirm">确定</string>
+    <string name="joyose_copied">已复制到剪贴板</string>
+    <string name="joyose_cloud_control_title">云控</string>
+    <string name="joyose_cloud_control_disable">禁用云控</string>
+    <string name="joyose_cloud_control_disable_summary">全局禁止 Joyose 同步云控数据，覆盖全部云端策略，不限于刷新率相关规则。</string>
+    <string name="joyose_overview_status_disabled">云控已全局禁用</string>
+    <string name="joyose_overview_status_enabled">云控未禁用</string>
+    <string name="joyose_overview_summary_disabled">Joyose 的云控同步已被全局拦截，云端下发的策略不会被应用。</string>
+    <string name="joyose_overview_summary_enabled">Joyose 仍会同步云端策略，下方规则决定如何改写。</string>
+    <string name="joyose_overview_rule_label">当前规则</string>
+    <string name="joyose_overview_cloud_label">云控同步</string>
+    <string name="joyose_overview_cloud_disabled">已禁用</string>
+    <string name="joyose_overview_cloud_enabled">已开启</string>
+    <string name="joyose_rule_short_block_all">阻止全部</string>
+    <string name="joyose_rule_short_remove_app_list">移除应用规则</string>
+    <string name="joyose_rule_short_remove_app_dynamic_fps">移除动态帧率</string>
+    <string name="joyose_rule_short_modify_app_dynamic_fps">改写动态帧率</string>
+    <string name="joyose_rule_short_keep_all">保留全部</string>
+    <string name="joyose_rule_block_all_summary">忽略全部云端下发的策略。</string>
+    <string name="joyose_rule_remove_app_list_summary">移除云端配置中的应用规则。</string>
+    <string name="joyose_rule_remove_app_dynamic_fps_summary">移除云端配置中的动态帧率规则。</string>
+    <string name="joyose_rule_modify_app_dynamic_fps_summary">将动态帧率规则中的帧率上限改写为 999。</string>
+    <string name="joyose_rule_keep_all_summary">保留全部云端规则并原样应用。</string>
+    <string name="joyose_root_clear_confirm_title">清除 Joyose 数据？</string>
+    <string name="joyose_root_clear_confirm_message">将以 Root 身份执行 pm clear com.xiaomi.joyose。Joyose 的全部应用数据会被清除，本模块显示的当前配置也会被清空。需要 Root 权限。</string>
+    <string name="joyose_root_clear_confirm_action">清除</string>
+    <string name="joyose_profile_captured">已捕获的云端配置</string>
+    <string name="joyose_profile_empty_title">尚未捕获到配置</string>
+    <string name="joyose_profile_empty_summary">Joyose 同步云控配置后，这里会显示拦截并改写后的 JSON。</string>
+    <string name="joyose_profile_meta">JSON · %1$d 行</string>
+    <string name="joyose_profile_expand">展开全部（%1$d 行）</string>
+    <string name="joyose_profile_collapse">收起</string>
+
+    <string name="about_version_summary">适用于 HyperOS 的刷新率与性能控制模块。</string>
+    <string name="about_links_title">链接</string>
+    <string name="about_github">GitHub 仓库</string>
+    <string name="about_special_thanks">特别致谢</string>
+    <string name="about_special_thanks_summary">开源项目与致谢</string>
+    <string name="thanks_original_project">MIUIPerfSaver</string>
+    <string name="about_appearance_title">外观</string>
+    <string name="about_show_launcher_icon">显示桌面图标</string>
+    <string name="about_show_launcher_icon_summary">关闭后将隐藏桌面上的应用图标，仍可从 Xposed 管理器打开模块设置页</string>
+    <string name="about_restart_oobe">重新开始 OOBE</string>
+    <string name="about_restart_oobe_summary">再次查看首次启动引导和推荐的设置项</string>
+    <string name="about_launcher_icon_failed">无法更改桌面图标开关</string>
+    <string name="about_environment_title">环境</string>
+    <string name="about_environment_xposed_title">Xposed 框架</string>
+    <string name="about_xposed_version">Xposed 版本 %1$d</string>
+    <string name="about_xposed_inactive">Xposed 框架未激活，请在 LSPosed 中启用 HyperPerfSaver 并勾选推荐的作用域。</string>
+    <string name="about_xposed_active_short">已激活</string>
+    <string name="about_xposed_inactive_short">未激活</string>
+    <string name="about_tag_xposed">Xposed Hook</string>
+    <string name="about_tag_root">可选的 Root 功能支持</string>
+    <string name="about_license_title">许可证</string>
+    <string name="about_license_name">GPL-3.0</string>
+    <string name="about_license_summary">GNU 通用公共许可证 v3.0</string>
+    <string name="thanks_projects_title">原项目</string>
+    <string name="thanks_miuix_title">组件库</string>
+    <string name="thanks_miuix_library">Miuix</string>
+    <string name="developer_notes_title">开发者碎碎念</string>
+    <string name="developer_notes_p1">说实话有些不知道该怎么评价。</string>
+    <string name="developer_notes_p2">原项目已经很长时间没有更新维护了，但是几乎大部分功能在 HyperOS 4 上都可以正常工作，这能说是小米代码兼容性优秀，还是说澎湃 OS 这座烂山压根就没怎么清理呢…</string>
+    <string name="developer_notes_p3">到现在也不能理解。</string>
+    <string name="developer_notes_p3_body">小米为什么要在默认刷新率档位下把指南针、录音机、日历、时钟、音乐、服务与反馈这些系统组件锁 60 帧（小米旗舰机型则锁 90 帧）。</string>
+    <string name="developer_notes_p4">最后再次感谢原大佬 Rdtoy 的付出，老一辈人做的代码还是安心✧*｡٩(ˊωˋ*)و✧*｡</string>
+    <string name="navigate_back">返回</string>
+
+    <string name="url_project_page">https://github.com/YunYanShaoKaoJiang/HyperPerfSaver</string>
+    <string name="url_original_project">https://github.com/rdtoy/MIUIPerfSaver</string>
+    <string name="url_miuix">https://github.com/compose-miuix-ui/miuix</string>
+    <string name="url_license">https://www.gnu.org/licenses/gpl-3.0.html</string>
+
+    <string name="onboarding_welcome_title">欢迎使用 HyperPerfSaver</string>
+    <string name="onboarding_welcome_subtitle">适用于 HyperOS 的刷新率与性能控制模块</string>
+    <string name="onboarding_feature_refresh_title">逐应用自定义刷新率</string>
+    <string name="onboarding_feature_refresh_summary">为每个应用单独选择屏幕刷新率，未设置的应用将使用全局默认值。</string>
+    <string name="onboarding_feature_joyose_title">Joyose 控制</string>
+    <string name="onboarding_feature_joyose_summary">改写云端策略规则、全局禁用云控，并支持高级操作 Joyose 服务。</string>
+    <string name="onboarding_feature_miuix_title">令人耳目一新的设计</string>
+    <string name="onboarding_feature_miuix_summary">全新柔光玻璃材质与光效设计，光感变化随操作而变，视觉质感更加细腻。支持柔性悬浮框架，适配多尺寸屏幕形态，内容浏览更沉浸、功能层级更清晰。</string>
+    <string name="onboarding_skip">跳过</string>
+    <string name="onboarding_back">上一步</string>
+    <string name="onboarding_next">继续</string>
+    <string name="onboarding_permissions_title">权限与激活</string>
+    <string name="onboarding_permissions_intro">开始前，请确认以下项目已就绪。</string>
+    <string name="onboarding_item_xposed_title">Xposed 模块已激活</string>
+    <string name="onboarding_item_xposed_ready">API %1$d 已激活</string>
+    <string name="onboarding_item_xposed_missing">未激活</string>
+    <string name="onboarding_item_xposed_summary">请在 LSPosed 中启用 HyperPerfSaver，并将作用域勾选为 电量和性能（com.miui.powerkeeper）、Joyose（com.xiaomi.joyose）。</string>
+    <string name="onboarding_item_app_list_title">应用列表权限</string>
+    <string name="onboarding_item_app_list_ready">已授予</string>
+    <string name="onboarding_item_app_list_missing">未授予</string>
+    <string name="onboarding_item_app_list_summary">HyperPerfSaver 需要此权限才能读取已安装应用列表。</string>
+    <string name="onboarding_item_root_title">Root 权限</string>
+    <string name="onboarding_item_root_checking">检测中…</string>
+    <string name="onboarding_item_root_ready">已授权</string>
+    <string name="onboarding_item_root_missing">未授权</string>
+    <string name="onboarding_item_root_summary">Joyose 页的 Root 操作需要授予 Root 权限，未授予时其余功能不受影响。</string>
+    <string name="onboarding_item_packages_title">Joyose 与电量和性能</string>
+    <string name="onboarding_item_packages_ready">已安装</string>
+    <string name="onboarding_item_packages_missing">未找到</string>
+    <string name="onboarding_item_packages_summary">HyperPerfSaver 的相关功能依赖系统的 Joyose 与电量和性能应用。</string>
+    <string name="onboarding_grant">授予</string>
+    <string name="onboarding_recheck">重新检测</string>
+    <string name="onboarding_basics_title">基础设置</string>
+    <string name="onboarding_basics_intro">之后可随时在应用中修改这些设置。</string>
+    <string name="onboarding_finish_title">设置完毕</string>
+    <string name="onboarding_finish_summary">HyperPerfSaver 已准备就绪。\n现在可以在主界面配置刷新率与 Joyose 策略。</string>
+    <string name="onboarding_start">开始使用</string>
+    <string name="onboarding_recommended_title">开发者推荐的设置项</string>
+    <string name="onboarding_recommended_intro">这些是为你推荐的设置项，应用这些设置以获得更好的体验。之后随时可以在应用中修改这些设置项。</string>
+    <string name="onboarding_recommended_fps_title">推荐刷新率</string>
+    <string name="onboarding_recommended_fps_summary">这些应用在默认刷新率下被小米锁 60Hz/90Hz，HyperPerfSaver 将它们设置为 120Hz 以获得更顺滑的滑动与动画；其他应用保持全局默认。</string>
+    <string name="onboarding_recommended_fps_unsupported">当前屏幕不支持 120 Hz，将跳过应用刷新率设置。</string>
+    <string name="onboarding_recommended_apply">应用推荐设置</string>
+    <string name="onboarding_recommended_not_installed">未安装</string>
+    <string-array name="recommended_app_packages">
+        <item>com.milink.service</item>
+        <item>com.android.calendar</item>
+        <item>com.android.deskclock</item>
+        <item>com.android.soundrecorder</item>
+        <item>com.mipay.wallet</item>
+        <item>com.android.providers.downloads.ui</item>
+        <item>com.miui.huanji</item>
+        <item>com.miui.compass</item>
+        <item>com.xiaomi.scanner</item>
+        <item>com.android.camera</item>
+        <item>com.miui.virtualsim</item>
+        <item>com.miui.video</item>
+        <item>com.miui.miservice</item>
+        <item>com.xiaomi.vipaccount</item>
+        <item>com.miui.player</item>
+    </string-array>
+    <string-array name="recommended_app_names">
+        <item>设备互联</item>
+        <item>日历</item>
+        <item>时钟</item>
+        <item>录音机</item>
+        <item>钱包</item>
+        <item>下载管理</item>
+        <item>小米换机</item>
+        <item>指南针</item>
+        <item>AI扫描</item>
+        <item>相机</item>
+        <item>全球上网</item>
+        <item>小米视频</item>
+        <item>服务与反馈</item>
+        <item>小米社区</item>
+        <item>小米音乐</item>
+    </string-array>
+    <string name="nav_rail_expand">展开导航栏</string>
+    <string name="nav_rail_collapse">收起导航栏</string>
+</resources>

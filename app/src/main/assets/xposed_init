@@ -1,0 +1,2 @@
+com.kernel.hyperperfsaver.xposed.HookMain
+com.kernel.hyperperfsaver.xposed.HookSelf
